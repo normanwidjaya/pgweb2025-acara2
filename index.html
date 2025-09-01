@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Kabupaten Sukoharjo</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#deskripsi">Deskripsi</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#penduduk">Jumlah Penduduk</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#kecamatan">Kecamatan</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#website">Website</a>
+              <li class="nav-item">
+                <a class="nav-link" href="#foto-video">Gambar</a>
+                  </li>  
+                </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+    <main class="container mt-3">
+        <!-- title -->
+        <div class="alert alert-primary" role="alert">
+            <h1>Kabupaten Sukoharjo</h1>
+            <h5>Kota Surakarta</h5>
+          </div>
+
+          <!-- description -->
+          <div class="card" id="deskripsi">
+            <div class="card-header">
+              Deskripsi
+            </div>
+            <div class="card-body">
+              <p class="card-text">Kabupaten Sukoharjo adalah sebuah wilayah kabupaten yang terletak di Provinsi Jawa Tengah, Indonesia. Ibu kotanya berada di kecamatan Sukoharjo, sekitar 10 km sebelah selatan Kota Surakarta. Pada akhir tahun 2024, jumlah penduduk Sukoharjo sebanyak 916.472 jiwa.</p>
+              <p class="card-text">Kabupaten ini berbatasan dengan Kota Solo di utara, Karanganyar di timur, Wonogiri dan Kabupaten Gunungkidul (Daerah Istimewa Yogyakarta) di selatan, serta Klaten dan Boyolali di barat.</p>
+              <p class="card-text">Kabupaten Sukoharjo juga mempunyai beberapa julukan yang cukup terkenal, di antaranya Kabupaten Makmur, Tekstil, Gamelan, The House of Souvenir, Gadis (perdagangan, pendidikan, industri, dan bisnis), Kabupaten Jamu, Kabupaten Pramuka, serta Kabupaten Batik.</p>
+            </div>
+          </div>
+
+          <!-- population -->
+          <div class="card mt-3" id="penduduk">
+            <div class="card-header">
+              Penduduk
+            </div>
+            <div class="card-body">
+                <table class="table table-striped table-bordered">
+                    <tr>
+                        <td>No</td>
+                        <td>Jenis Kelamin</td>
+                        <td>Jumlah</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Laki-laki</td>
+                        <td>458.337 jiwa</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Perempuan</td>
+                        <td>458.135 jiwa</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Total</td>
+                        <td>916.472 jiwa</td>
+                    </tr>
+                </table>
+            </div>
+          </div>
+
+          <!-- kecamatan -->
+          <div class="card mt-3" id="kecamatan">
+            <div class="card-header">
+              Kecamatan
+            </div>
+            <div class="card-body">
+                <ol>
+                    <li>Baki</li>
+                    <li>Bendosari</li>
+                    <li>Bulu</li>
+                    <li>Gatak</li>
+                    <li>Grogol</li>
+                    <li>Kartasura</li>
+                    <li>Mojolaban</li>
+                    <li>Nguter</li>
+                    <li>Polokarto</li>
+                    <li>Sukoharjo</li>
+                    <li>Tawangsari</li>
+                    <li>Weru</li>
+                  </ol>
+            </div>
+          </div>
+
+          <!-- Link Website -->
+          <div class="card mt-3" id="website">
+            <div class="card-header">
+              Website
+            </div>
+            <div class="card-body">
+                <a href="https://sukoharjokab.go.id/" target="_blank" rel="noopener noreferrer" title="Klik untuk membuka Website">Website Pemkab Sukoharjo</a>
+            </div>
+          </div>
+
+          <!-- Photos & Videos -->
+          <div class="card mt-3" id="foto-video">
+            <div class="card-header">
+              Foto & Video
+            </div>
+            <div class="card-body">
+                <img src="Kabupaten Sukoharjo.jpeg" alt="Kabupaten Sukoharjo" height="200px" title="Tugu Adipura Simpang Lima Sukoharjo">
+            </div>
+          </div>
+
+          <!-- iframe -->
+          <div class="card mt-3" id="foto-video">
+            <div class="card-header">
+              YouTube Video
+              <div class="card-body">
+                <h5 class="card-title">Profil Sukoharjo</h5>
+                <div class="ratio ratio-16x9">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/aB1mAL-alUI?si=pNVxH59ao2zVhQGa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+          </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
